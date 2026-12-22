@@ -1,0 +1,20 @@
+# Web server (required for Flask deployment on Render; Flask installs Jinja2/Werkzeug automatically)
+Flask
+gunicorn
+
+# Core data & saved-model libraries (exact versions matching your current requirements.txt)
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+joblib
+
+# Conditional — uncomment ONLY the lines imported by app.py, config.py, services/, utils/, or inside models/
+# imbalanced-learn==0.11.0
+# xgboost
+# lightgbm
+# catboost
+# shap
+# python-dotenv
+# matplotlib==3.7.2
+# seaborn==0.12.2
+# requests
